@@ -18,8 +18,6 @@ My open-source work includes bug fixes, compatibility improvements, regression t
 | :--- | :--- |
 | [**OBDium**](https://github.com/croquete1/obdium) | Vehicle diagnostics — active development on a fork, focused on Rust, OBD-II communication, ISO-TP, typed errors and native Slint UI migration. |
 | [**ApolloOffice**](https://github.com/croquete1/ApolloOffice) | Developer automation — active development on a fork, focused on verified pull-request workflows, regression evidence, reliability and CI/CD. |
-| [**Open Tender Watch**](https://github.com/croquete1/observatory) | Public procurement transparency — a Rails-based tool for surfacing documented risk indicators for human review, not automated accusations. |
-| [**Fitness-Pro**](https://github.com/croquete1/Fitness-Pro) | Full-stack management dashboard — authentication, role-based access control, administration and audit workflows using Next.js and TypeScript. |
 
 ## Open-source contributions
 
