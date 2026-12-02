@@ -1,0 +1,49 @@
+name: Public contribution snapshot
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/update-profile.yml'
+      - 'README.md'
+      - 'README.pt.md'
+      - 'data/contributions.json'
+      - 'docs/contributions.md'
+permissions:
+  contents: read
+concurrency:
+  group: public-profile
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests
+      - run: python3 scripts/update_contributions.py --check
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'push'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Refresh public data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_contributions.py
+      - run: python3 scripts/update_contributions.py --check
+      - name: Commit only changed snapshot files
+        run: |
+          git add README.md README.pt.md data/contributions.json docs/contributions.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(profile): refresh public contribution snapshot"
+          git push origin HEAD:main
