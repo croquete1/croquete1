@@ -1,77 +1,57 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img src="./assets/hero-dark.svg" alt="André Gomes — Software developer and open-source contributor" width="100%">
-  </picture>
+# André Gomes
 
-  <h3>Useful software. Clear architecture. Thoughtful experiences.</h3>
-  <p><strong>Full-stack development · Open-source contributions · Product craftsmanship</strong></p>
-  <p>
-    <a href="#selected-work">Selected work</a> ·
-    <a href="#open-source--stremio">Open source</a> ·
-    <a href="https://github.com/croquete1?tab=repositories">Public repositories</a> ·
-    <a href="./README.pt.md">Português 🇵🇹</a>
-  </p>
-  <p>
-    <code>TypeScript</code> &nbsp; <code>React</code> &nbsp; <code>Next.js</code> &nbsp;
-    <code>Node.js</code> &nbsp; <code>Rust</code> &nbsp; <code>Ruby on Rails</code>
-  </p>
-</div>
+**Software Developer · Open-Source Contributor**
 
----
+Building reliable software across systems programming, desktop applications and full-stack development.
 
-### About
+[Repositories](https://github.com/croquete1?tab=repositories) · [Open-source contributions](https://github.com/pulls?q=is%3Apr+author%3Acroquete1+-user%3Acroquete1+is%3Apublic) · [Português](./README.pt.md)
 
-I'm André, a developer who enjoys turning complex requirements into **useful, maintainable software**. My focus is on clear architecture, dependable systems, polished interfaces and the small details that improve a product.
+## About
 
-I build across the stack and contribute to open-source projects, including [Stremio](https://github.com/Stremio).
+I work across the software stack, with a particular interest in Rust, native desktop applications, automotive diagnostics and developer tooling. I value clear architecture, predictable behaviour, practical interfaces and engineering decisions backed by evidence.
 
-### Selected work
+My open-source work includes bug fixes, compatibility improvements, regression testing, localisation and continuous integration. I also develop full-stack applications and data-driven tools.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/croquete1/observatory">↗ Open Tender Watch</a></h3>
-      <p>Exploring transparency in public procurement, with documented risk indicators for human review — not accusations or automated conclusions.</p>
-      <p><code>Rails</code> <code>Hotwire</code> <code>SQLite</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/croquete1/Fitness-Pro">↗ Fitness-Pro</a></h3>
-      <p>A fitness-management dashboard featuring authentication, role-based access control, administration tools and structured product workflows.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Prisma</code></p>
-    </td>
-  </tr>
-</table>
+## Selected work
 
-### Open source · Stremio
+| Project | Focus |
+| :--- | :--- |
+| [**OBDium**](https://github.com/croquete1/obdium) | Vehicle diagnostics — active development on a fork, focused on Rust, OBD-II communication, ISO-TP, typed errors and native Slint UI migration. |
+| [**ApolloOffice**](https://github.com/croquete1/ApolloOffice) | Developer automation — active development on a fork, focused on verified pull-request workflows, regression evidence, reliability and CI/CD. |
+| [**Open Tender Watch**](https://github.com/croquete1/observatory) | Public procurement transparency — a Rails-based tool for surfacing documented risk indicators for human review, not automated accusations. |
+| [**Fitness-Pro**](https://github.com/croquete1/Fitness-Pro) | Full-stack management dashboard — authentication, role-based access control, administration and audit workflows using Next.js and TypeScript. |
 
-I contribute improvements to the Stremio ecosystem, spanning application behaviour, compatibility and localisation. Some selected public contributions:
+## Open-source contributions
+
+Selected upstream pull requests merged into the [Stremio](https://github.com/Stremio) ecosystem:
 
 | Repository | Contribution |
-|:--|:--|
-| [stremio-shell-ng](https://github.com/Stremio/stremio-shell-ng/pull/109) | Retry single-instance handoff when another instance owns the pipe · PR #109 |
-| [stremio-shell-ng](https://github.com/Stremio/stremio-shell-ng/pull/110) | Safer handling of locally dropped files · PR #110 |
-| [stremio-core](https://github.com/Stremio/stremio-core/pull/1068) | Support statistics requests without a file index · PR #1068 |
-| [stremio-web](https://github.com/Stremio/stremio-web/pull/1474) | Skip view transitions on WebKitGTK · PR #1474 |
+| :--- | :--- |
+| stremio-shell-ng | [#109 — Improve single-instance handoff reliability](https://github.com/Stremio/stremio-shell-ng/pull/109) |
+| stremio-shell-ng | [#110 — Prevent local file drops from opening in the browser](https://github.com/Stremio/stremio-shell-ng/pull/110) |
+| stremio-core | [#1068 — Support statistics requests without a file index](https://github.com/Stremio/stremio-core/pull/1068) |
+| stremio-web | [#1474 — Avoid unsupported view transitions on WebKitGTK](https://github.com/Stremio/stremio-web/pull/1474) |
 
-<p align="right"><a href="https://github.com/pulls?q=is%3Apr+author%3Acroquete1+org%3AStremio">All public Stremio pull requests →</a></p>
+Additional open-source work includes [PdfCraft](https://github.com/croquete1/pdfcraft), a native Rust PDF workbench, and exploration of shared localisation infrastructure through [craft-i18n](https://github.com/croquete1/craft-i18n).
 
-### Tools & technologies
+[Browse public upstream pull requests](https://github.com/pulls?q=is%3Apr+author%3Acroquete1+-user%3Acroquete1+is%3Apublic)
 
-| Frontend | Backend & systems | Data & workflow |
-|:--|:--|:--|
-| TypeScript · JavaScript | Node.js · Rust | PostgreSQL · SQLite |
-| React · Next.js | Ruby · Rails | Git · GitHub |
-| HTML · CSS | APIs · application architecture | Testing · code review |
+## Technical focus
 
-### Principles
+| Area | Technologies and practices |
+| :--- | :--- |
+| Systems & desktop | Rust · Slint · Native application development |
+| Web & application development | TypeScript · JavaScript · React · Next.js · Node.js · Ruby on Rails |
+| Data & infrastructure | PostgreSQL · SQLite · Supabase · Docker · Vercel |
+| Software quality | Git · GitHub Actions · CI/CD · Regression testing · Code review · Technical documentation |
 
-> Make complexity understandable. Build for real people. Test what matters. Keep improving.
+## Engineering approach
+
+- **Architecture:** clear module boundaries, maintainable code and explicit contracts.
+- **Reliability:** typed errors, meaningful regression tests and evidence-based fixes.
+- **Delivery:** reproducible builds, efficient CI/CD and reviewable changes.
+- **Product quality:** accessible, practical interfaces and attention to real user workflows.
 
 ---
 
-<div align="center">
-  <sub>Only public projects and contributions are featured here.</sub>
-  <p><a href="https://github.com/croquete1?tab=repositories">Explore public repositories →</a></p>
-</div>
+<sub>Public projects and verifiable contributions only. Forks are identified explicitly; upstream projects retain their original ownership.</sub>
