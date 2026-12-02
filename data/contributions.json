@@ -1,0 +1,132 @@
+{
+  "merged": [
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 5470,
+      "title": "M12: um subformulário repetido mantém o mínimo de instâncias de occur, seja qual for o dado (#4744)",
+      "date": "2026-11-26"
+    },
+    {
+      "repository": "Silvertree2010/ApolloOffice",
+      "number": 7,
+      "title": "Provision Node 24 + fnm and diagnose setup failures",
+      "date": "2026-11-16"
+    },
+    {
+      "repository": "Stremio/stremio-shell-ng",
+      "number": 109,
+      "title": "Retry single-instance handoff while another instance owns the pipe",
+      "date": "2026-10-20"
+    },
+    {
+      "repository": "Stremio/stremio-core",
+      "number": 1068,
+      "title": "Support statistics requests without a file index",
+      "date": "2026-10-02"
+    },
+    {
+      "repository": "Stremio/stremio-shell-ng",
+      "number": 110,
+      "title": "Do not open dropped local files in the browser",
+      "date": "2026-09-30"
+    },
+    {
+      "repository": "Stremio/stremio-web",
+      "number": 1474,
+      "title": "[linux] Skip view transitions on WebKitGTK",
+      "date": "2026-09-28"
+    },
+    {
+      "repository": "Stremio/stremio-translations",
+      "number": 814,
+      "title": "Update pt-PT.json",
+      "date": "2024-07-26"
+    },
+    {
+      "repository": "Stremio/stremio-translations",
+      "number": 504,
+      "title": "Some little fixes, it´s complety translated",
+      "date": "2022-04-25"
+    },
+    {
+      "repository": "Stremio/stremio-translations",
+      "number": 468,
+      "title": "Update translation English - Portuguese",
+      "date": "2022-01-31"
+    },
+    {
+      "repository": "Stremio/stremio-translations",
+      "number": 476,
+      "title": "Update README.md",
+      "date": "2022-01-31"
+    }
+  ],
+  "open": [
+    {
+      "repository": "storytold/craft-i18n",
+      "number": 328,
+      "title": "PdfCraft: tradução pt-br das strings de pesquisa em pasta",
+      "date": "2026-12-02"
+    },
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 5382,
+      "title": "M12: a edição de um campo XFA sobrescreve o stream datasets no lugar, sem o deixar órfão (#5155)",
+      "date": "2026-11-29"
+    },
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 5409,
+      "title": "M12: um campo XFA liga-se ao seu nó de dados dentro de um contentor que o template não tem (#5337)",
+      "date": "2026-11-29"
+    },
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 5475,
+      "title": "XFA: um campo num subformulário sem dados lê e escreve no âmbito acima (#5442)",
+      "date": "2026-11-29"
+    },
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 7846,
+      "title": "M12: procurar em todos os PDF de uma pasta (#5439)",
+      "date": "2026-11-23"
+    },
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 5613,
+      "title": "Duplicar separador de documento (#5604)",
+      "date": "2026-11-04"
+    },
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 5376,
+      "title": "fix(app): corrigir aviso na barra de tarefas ao abrir PDFs externamente (#5344)",
+      "date": "2026-11-01"
+    },
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 5384,
+      "title": "M12: uma linha de texto editada alarga o recorte que a delimita, para mostrar uma substituição mais longa (#5207)",
+      "date": "2026-11-01"
+    },
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 5433,
+      "title": "Corrigir o arrastamento da barra lateral de navegação (#5351)",
+      "date": "2026-11-01"
+    },
+    {
+      "repository": "storytold/pdfcraft",
+      "number": 5440,
+      "title": "UI: aumenta o espaçamento do conteúdo dos separadores (#2657)",
+      "date": "2026-11-01"
+    },
+    {
+      "repository": "Stremio/stremio-service",
+      "number": 114,
+      "title": "Fix Windows-only clippy warnings and lint Windows in CI",
+      "date": "2026-09-27"
+    }
+  ]
+}

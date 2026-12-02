@@ -1,68 +1,72 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-light.svg">
+  <img alt="André Gomes — Systems programming and open source" src="./assets/portfolio-light.svg" width="100%">
+</picture>
+
 # André Gomes
 
 **Software Developer | Systems Programming & Open Source**
 
-I develop maintainable software with a focus on native desktop applications, automotive diagnostics, developer tooling and software reliability. My work spans Rust and full-stack development, with an emphasis on clear architecture, practical interfaces and reproducible testing.
+I develop maintainable software, with an emphasis on native applications, automotive diagnostics, developer tooling and software reliability. My work spans Rust and full-stack development.
 
-[GitHub repositories](https://github.com/croquete1?tab=repositories) · [Public upstream contributions](https://github.com/pulls?q=is%3Apr+author%3Acroquete1+-user%3Acroquete1+is%3Apublic) · [Português](./README.pt.md)
+[Public repositories](https://github.com/croquete1?tab=repositories) · [Upstream pull requests](https://github.com/pulls?q=is%3Apr+author%3Acroquete1+-user%3Acroquete1+is%3Apublic) · [Português](./README.pt.md)
 
 ## Selected work
 
-| Project | Current development focus |
-| :--- | :--- |
-| [**OBDium**](https://github.com/croquete1/obdium) | Automotive diagnostics in Rust. OBD-II and ISO-TP communication, protocol-specific response handling, typed adapter errors and migration to a native Slint interface. |
-| [**ApolloOffice**](https://github.com/croquete1/ApolloOffice) | Local developer automation. Verified issue-to-PR workflows, regression evidence, recovery mechanisms, CI/CD optimisation and reliable task execution. |
+### [OBDium](https://github.com/croquete1/obdium) — Automotive diagnostics
 
-Both projects are active development forks. Their upstream projects retain their original ownership.
+Active development fork focused on Rust, OBD-II and ISO-TP communication, protocol-specific response handling, typed adapter errors and migration to Slint.
+
+**Focus:** protocol reliability · native desktop UI · regression testing
+
+[Source](https://github.com/croquete1/obdium) · [Development activity](https://github.com/croquete1/obdium/pulls) · [Roadmap](https://github.com/croquete1/obdium/blob/main/docs/ROADMAP.md)
+
+### [ApolloOffice](https://github.com/croquete1/ApolloOffice) — Developer automation
+
+Active development fork focused on local issue-to-PR automation, verified regression evidence, recovery mechanisms and CI/CD optimisation.
+
+**Focus:** software delivery · engineering reliability · test-first workflows
+
+[Source](https://github.com/croquete1/ApolloOffice) · [Development activity](https://github.com/croquete1/ApolloOffice/pulls) · [Roadmap](https://github.com/croquete1/ApolloOffice/blob/main/docs/operational-roadmap.md)
+
+Both projects are forks; upstream ownership is retained. Development focus does not imply released or completed functionality.
 
 ## Open-source contributions
 
-### Merged upstream
+<!-- contributions:start -->
+**10 merged PRs · 11 open PRs · 8 external repositories**
 
-Selected contributions accepted and integrated by upstream projects:
+[Public contribution history](./docs/contributions.md)
+<!-- contributions:end -->
 
-| Project | Contribution |
+Selected merged upstream contributions:
+
+| Project | Engineering contribution |
 | :--- | :--- |
-| [Stremio Shell NG](https://github.com/Stremio/stremio-shell-ng) | [#109 — Improve single-instance handoff reliability](https://github.com/Stremio/stremio-shell-ng/pull/109) |
-| Stremio Shell NG | [#110 — Prevent local file drops from opening in the browser](https://github.com/Stremio/stremio-shell-ng/pull/110) |
-| [Stremio Core](https://github.com/Stremio/stremio-core) | [#1068 — Support statistics requests without a file index](https://github.com/Stremio/stremio-core/pull/1068) |
-| [Stremio Web](https://github.com/Stremio/stremio-web) | [#1474 — Avoid unsupported view transitions on WebKitGTK](https://github.com/Stremio/stremio-web/pull/1474) |
-| [PdfCraft](https://github.com/storytold/pdfcraft) | [#5470 — Preserve minimum XFA subform instance counts](https://github.com/storytold/pdfcraft/pull/5470) |
+| [PdfCraft #5470](https://github.com/storytold/pdfcraft/pull/5470) | Preserve minimum XFA subform instance counts |
+| [ApolloOffice #7](https://github.com/Silvertree2010/ApolloOffice/pull/7) | Node 24 and fnm provisioning; setup failure diagnostics |
+| [Stremio Shell NG #109](https://github.com/Stremio/stremio-shell-ng/pull/109) | Improve single-instance handoff reliability |
+| [Stremio Shell NG #110](https://github.com/Stremio/stremio-shell-ng/pull/110) | Prevent local file drops from opening in the browser |
+| [Stremio Core #1068](https://github.com/Stremio/stremio-core/pull/1068) | Support statistics requests without a file index |
+| [Stremio Web #1474](https://github.com/Stremio/stremio-web/pull/1474) | Avoid unsupported view transitions on WebKitGTK |
+| [Stremio translations #814](https://github.com/Stremio/stremio-translations/pull/814) | Portuguese localisation |
 
-### Other upstream work
+Additional work: [PdfCraft](https://github.com/storytold/pdfcraft) (native PDF tooling), [craft-i18n](https://github.com/storytold/craft-i18n/pull/328) (localisation) and [Stremio Service](https://github.com/Stremio/stremio-service/pull/114) (Windows CI and linting).
 
-- **[PdfCraft](https://github.com/storytold/pdfcraft)** — [Search across PDFs in a folder (#7846)](https://github.com/storytold/pdfcraft/pull/7846), [duplicate document tabs (#5613)](https://github.com/storytold/pdfcraft/pull/5613) and [XFA field scope handling (#5475)](https://github.com/storytold/pdfcraft/pull/5475).
-- **[craft-i18n](https://github.com/storytold/craft-i18n)** — [Brazilian Portuguese localisation for folder search (#328)](https://github.com/storytold/craft-i18n/pull/328).
+## Technical focus
 
-[View all public upstream pull requests](https://github.com/pulls?q=is%3Apr+author%3Acroquete1+-user%3Acroquete1+is%3Apublic)
-
-## Core technologies
-
-![Rust](https://img.shields.io/badge/Rust-222222?style=flat-square&logo=rust&logoColor=white)
-![Slint](https://img.shields.io/badge/Slint-2379D8?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1875C9?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2463B5?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-E6B422?style=flat-square&logo=linux&logoColor=black)
+![Rust](./assets/stack-rust.svg) ![Slint](./assets/stack-slint.svg) ![TypeScript](./assets/stack-typescript.svg) ![React](./assets/stack-react.svg) ![Next.js](./assets/stack-nextjs.svg) ![Docker](./assets/stack-docker.svg) ![GitHub Actions](./assets/stack-ci.svg)
 
 | Area | Technologies and practices |
 | :--- | :--- |
-| Systems & desktop | Rust, Slint, native applications, communication protocols |
+| Systems & desktop | Rust, Slint, communication protocols |
 | Web development | TypeScript, JavaScript, React, Next.js, Node.js, Ruby on Rails |
-| Data & infrastructure | PostgreSQL, SQLite, Supabase, Docker, Vercel |
-| Software quality | Git, GitHub Actions, CI/CD, regression testing, code review |
+| Data & infrastructure | PostgreSQL, SQLite, Supabase, Docker, Vercel, Linux |
+| Software quality | Git, CI/CD, regression testing, code review |
 
 ## Engineering approach
 
-- **Architecture:** clear module boundaries, explicit contracts and maintainable code.
-- **Reliability:** typed errors, regression tests and fixes supported by evidence.
-- **Delivery:** reproducible builds, efficient CI/CD and reviewable changes.
-- **Product quality:** practical interfaces, accessibility and real user workflows.
+Clear module boundaries and explicit contracts; typed errors and evidence-based fixes; reproducible builds and reviewable changes; practical interfaces and accessibility.
 
----
-
-<sub>Public work and verifiable contributions. Upstream projects are credited to their respective authors.</sub>
+[Portfolio maintenance and data methodology](./docs/maintenance.md)

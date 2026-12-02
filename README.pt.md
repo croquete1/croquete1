@@ -1,74 +1,70 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img src="./assets/hero-dark.svg" alt="André Gomes — Programador e colaborador open source" width="100%">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-light.svg">
+  <img alt="André Gomes — Systems programming and open source" src="./assets/portfolio-light.svg" width="100%">
+</picture>
 
-  <h3>Software útil. Arquitetura clara. Experiências cuidadas.</h3>
-  <p><strong>Programador full-stack · Contribuições open source · Qualidade de produto</strong></p>
-  <p>
-    <a href="./README.md">English</a> ·
-    <a href="https://github.com/croquete1?tab=repositories">Projetos públicos</a> ·
-    <a href="https://github.com/pulls?q=is%3Apr+author%3Acroquete1+org%3AStremio">Contribuições para o Stremio</a>
-  </p>
-  <p>
-    <code>TypeScript</code> &nbsp; <code>React</code> &nbsp; <code>Next.js</code> &nbsp;
-    <code>Node.js</code> &nbsp; <code>Rust</code> &nbsp; <code>Ruby on Rails</code>
-  </p>
-</div>
+# André Gomes
 
----
+**Programador | Programação de sistemas e open source**
 
-### Sobre mim
+Desenvolvo software sustentável, com foco em aplicações nativas, diagnóstico automóvel, ferramentas de desenvolvimento e fiabilidade. Trabalho com Rust e desenvolvimento full-stack.
 
-Sou o André. Gosto de transformar problemas complexos em software simples de utilizar, bem estruturado e fácil de manter. Interesso-me especialmente por **arquitetura de aplicações**, **experiência de utilização**, **fiabilidade** e **qualidade de código**.
+[English](./README.md) · [Repositórios públicos](https://github.com/croquete1?tab=repositories) · [Contribuições externas](https://github.com/pulls?q=is%3Apr+author%3Acroquete1+-user%3Acroquete1+is%3Apublic)
 
-Desenvolvo aplicações em diferentes tecnologias e colaboro em projetos open source, incluindo o [Stremio](https://github.com/Stremio).
+## Projetos em destaque
 
-### Projetos em destaque
+### [OBDium](https://github.com/croquete1/obdium) — Diagnóstico automóvel
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/croquete1/observatory">↗ Open Tender Watch</a></h3>
-      <p>Transparência na contratação pública através de indicadores documentados de risco, sujeitos a análise humana — não conclusões sobre irregularidades.</p>
-      <p><code>Rails</code> <code>Hotwire</code> <code>SQLite</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/croquete1/Fitness-Pro">↗ Fitness-Pro</a></h3>
-      <p>Dashboard de gestão de atividade física com autenticação, permissões por função, administração e fluxos de utilização estruturados.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Prisma</code></p>
-    </td>
-  </tr>
-</table>
+Fork em desenvolvimento ativo: Rust, comunicação OBD-II e ISO-TP, tratamento de respostas, erros tipificados e migração para Slint.
 
-### Open source · Stremio
+**Foco:** fiabilidade de protocolos · interface nativa · testes de regressão
 
-Contribuições públicas para diferentes componentes do ecossistema Stremio, com foco no comportamento das aplicações, compatibilidade e localização.
+[Código](https://github.com/croquete1/obdium) · [Atividade](https://github.com/croquete1/obdium/pulls) · [Roadmap](https://github.com/croquete1/obdium/blob/main/docs/ROADMAP.md)
 
-| Repositório | Contribuição |
-|:--|:--|
-| [stremio-shell-ng](https://github.com/Stremio/stremio-shell-ng/pull/109) | Repetição da comunicação com uma instância já em execução · PR #109 |
-| [stremio-shell-ng](https://github.com/Stremio/stremio-shell-ng/pull/110) | Tratamento de ficheiros locais arrastados para a aplicação · PR #110 |
-| [stremio-core](https://github.com/Stremio/stremio-core/pull/1068) | Pedidos de estatísticas sem índice de ficheiro · PR #1068 |
-| [stremio-web](https://github.com/Stremio/stremio-web/pull/1474) | Compatibilidade de transições em WebKitGTK · PR #1474 |
+### [ApolloOffice](https://github.com/croquete1/ApolloOffice) — Automação de desenvolvimento
 
-### Tecnologias
+Fork em desenvolvimento ativo: automação local de issues para PRs, evidências de regressão, recuperação e otimização de CI/CD.
 
-| Interfaces | Backend e sistemas | Dados e ferramentas |
-|:--|:--|:--|
-| TypeScript · JavaScript | Node.js · Rust | PostgreSQL · SQLite |
-| React · Next.js | Ruby · Rails | Git · GitHub |
-| HTML · CSS | APIs e arquitetura | Testes · revisão de código |
+**Foco:** entrega de software · fiabilidade · testes
 
-### Como trabalho
+[Código](https://github.com/croquete1/ApolloOffice) · [Atividade](https://github.com/croquete1/ApolloOffice/pulls) · [Roadmap](https://github.com/croquete1/ApolloOffice/blob/main/docs/operational-roadmap.md)
 
-> Simplificar o que é complexo. Construir ferramentas úteis. Validar com evidências. Melhorar continuamente.
+Ambos são forks; a autoria original é preservada. O foco de desenvolvimento não significa funcionalidade concluída ou lançada.
 
----
+## Contribuições open source
 
-<div align="center">
-  <sub>Este perfil destaca apenas projetos e contribuições públicos.</sub>
-  <p><a href="https://github.com/croquete1?tab=repositories">Explorar repositórios públicos →</a></p>
-</div>
+<!-- contributions:start -->
+**10 PRs integrados · 11 PRs abertos · 8 repositórios externos**
+
+[Histórico público de contribuições](./docs/contributions.md)
+<!-- contributions:end -->
+
+| Projeto | Contribuição integrada |
+| :--- | :--- |
+| [PdfCraft #5470](https://github.com/storytold/pdfcraft/pull/5470) | Preservar o mínimo de instâncias de subformulários XFA |
+| [ApolloOffice #7](https://github.com/Silvertree2010/ApolloOffice/pull/7) | Provisionamento Node 24 e fnm; diagnóstico de falhas |
+| [Stremio Shell NG #109](https://github.com/Stremio/stremio-shell-ng/pull/109) | Fiabilidade da comunicação entre instâncias |
+| [Stremio Shell NG #110](https://github.com/Stremio/stremio-shell-ng/pull/110) | Tratamento de ficheiros locais arrastados |
+| [Stremio Core #1068](https://github.com/Stremio/stremio-core/pull/1068) | Estatísticas sem índice de ficheiro |
+| [Stremio Web #1474](https://github.com/Stremio/stremio-web/pull/1474) | Compatibilidade de transições WebKitGTK |
+| [Stremio translations #814](https://github.com/Stremio/stremio-translations/pull/814) | Localização portuguesa |
+
+Outros trabalhos: [PdfCraft](https://github.com/storytold/pdfcraft), [craft-i18n](https://github.com/storytold/craft-i18n/pull/328) e [Stremio Service](https://github.com/Stremio/stremio-service/pull/114).
+
+## Tecnologias
+
+![Rust](./assets/stack-rust.svg) ![Slint](./assets/stack-slint.svg) ![TypeScript](./assets/stack-typescript.svg) ![React](./assets/stack-react.svg) ![Next.js](./assets/stack-nextjs.svg) ![Docker](./assets/stack-docker.svg) ![GitHub Actions](./assets/stack-ci.svg)
+
+| Área | Tecnologias e práticas |
+| :--- | :--- |
+| Sistemas e desktop | Rust, Slint, protocolos de comunicação |
+| Web | TypeScript, JavaScript, React, Next.js, Node.js, Ruby on Rails |
+| Dados e infraestrutura | PostgreSQL, SQLite, Supabase, Docker, Vercel, Linux |
+| Qualidade | Git, CI/CD, testes de regressão, revisão de código |
+
+## Abordagem de engenharia
+
+Arquitetura clara, contratos explícitos, erros tipificados, correções sustentadas por evidências, builds reproduzíveis e interfaces práticas e acessíveis.
+
+[Manutenção e metodologia dos dados](./docs/maintenance.md)
