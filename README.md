@@ -35,7 +35,7 @@ Both projects are forks; upstream ownership is retained. Development focus does 
 ## Open-source contributions
 
 <!-- contributions:start -->
-**10 merged PRs · 11 open PRs · 8 external repositories**
+**10 merged PRs · 10 open PRs · 8 external repositories**
 
 [Public contribution history](./docs/contributions.md)
 <!-- contributions:end -->

@@ -35,7 +35,7 @@ Ambos são forks; a autoria original é preservada. O foco de desenvolvimento n�
 ## Contribuições open source
 
 <!-- contributions:start -->
-**10 PRs integrados · 11 PRs abertos · 8 repositórios externos**
+**10 PRs integrados · 10 PRs abertos · 8 repositórios externos**
 
 [Histórico público de contribuições](./docs/contributions.md)
 <!-- contributions:end -->

@@ -2,7 +2,7 @@
 
 Generated from GitHub public pull-request search for `croquete1`. Repositories owned by the account are excluded. Open does not necessarily mean under review. Original PR titles are retained.
 
-**10 merged · 11 open · 8 distinct external repositories across these states**
+**10 merged · 10 open · 8 distinct external repositories across these states**
 
 ## Merged
 
@@ -23,12 +23,11 @@ Generated from GitHub public pull-request search for `croquete1`. Repositories o
 
 | Last updated | Pull request | Original title |
 | :--- | :--- | :--- |
+| 2026-12-07 | [storytold/pdfcraft #7846](https://github.com/storytold/pdfcraft/pull/7846) | M12: procurar em todos os PDF de uma pasta (#5439) |
+| 2026-12-06 | [storytold/pdfcraft #5382](https://github.com/storytold/pdfcraft/pull/5382) | M12: a edição de um campo XFA sobrescreve o stream datasets no lugar, sem o deixar órfão (#5155) |
+| 2026-12-06 | [storytold/pdfcraft #5409](https://github.com/storytold/pdfcraft/pull/5409) | M12: um campo XFA liga-se ao seu nó de dados dentro de um contentor que o template não tem (#5337) |
+| 2026-12-03 | [storytold/pdfcraft #5475](https://github.com/storytold/pdfcraft/pull/5475) | XFA: um campo num subformulário sem dados lê e escreve no âmbito acima (#5442) |
 | 2026-12-02 | [storytold/craft-i18n #328](https://github.com/storytold/craft-i18n/pull/328) | PdfCraft: tradução pt-br das strings de pesquisa em pasta |
-| 2026-11-29 | [storytold/pdfcraft #5382](https://github.com/storytold/pdfcraft/pull/5382) | M12: a edição de um campo XFA sobrescreve o stream datasets no lugar, sem o deixar órfão (#5155) |
-| 2026-11-29 | [storytold/pdfcraft #5409](https://github.com/storytold/pdfcraft/pull/5409) | M12: um campo XFA liga-se ao seu nó de dados dentro de um contentor que o template não tem (#5337) |
-| 2026-11-29 | [storytold/pdfcraft #5475](https://github.com/storytold/pdfcraft/pull/5475) | XFA: um campo num subformulário sem dados lê e escreve no âmbito acima (#5442) |
-| 2026-11-23 | [storytold/pdfcraft #7846](https://github.com/storytold/pdfcraft/pull/7846) | M12: procurar em todos os PDF de uma pasta (#5439) |
-| 2026-11-04 | [storytold/pdfcraft #5613](https://github.com/storytold/pdfcraft/pull/5613) | Duplicar separador de documento (#5604) |
 | 2026-11-01 | [storytold/pdfcraft #5376](https://github.com/storytold/pdfcraft/pull/5376) | fix(app): corrigir aviso na barra de tarefas ao abrir PDFs externamente (#5344) |
 | 2026-11-01 | [storytold/pdfcraft #5384](https://github.com/storytold/pdfcraft/pull/5384) | M12: uma linha de texto editada alarga o recorte que a delimita, para mostrar uma substituição mais longa (#5207) |
 | 2026-11-01 | [storytold/pdfcraft #5433](https://github.com/storytold/pdfcraft/pull/5433) | Corrigir o arrastamento da barra lateral de navegação (#5351) |
